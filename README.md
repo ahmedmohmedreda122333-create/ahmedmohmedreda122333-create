@@ -1,16 +1,58 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Ahmed Mohamed 👋</h1>
 
-<!--
-**ahmedmohmedreda122333-create/ahmedmohmedreda122333-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Computer Science Student | Aspiring AI Engineer | Data Enthusiast</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Passionate about Artificial Intelligence, Data Science, and Data Engineering.
+  I enjoy learning new technologies and building practical projects.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Science Student.
+- 🤖 Aspiring AI Engineer.
+- 📊 Interested in Data Science & Data Analytics.
+- 🗄️ Exploring Data Engineering and modern data technologies.
+- 🐍 Learning Python and SQL.
+- 🚀 Focused on building real-world projects and improving my skills.
+
+### 🎯 My Goals
+
+- Master Python and Data Analysis.
+- Develop skills in Machine Learning and Deep Learning.
+- Learn Data Engineering and Big Data technologies.
+- Build and publish practical projects on GitHub.
+
+### 🛠️ Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql" />
+</p>
+
+### 📚 Currently Learning
+
+- Data Analysis
+- SQL & Databases
+- Data Science
+- Machine Learning
+- Data Engineering
+
+### 📂 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Data Science
+- Data Analytics
+- Data Engineering
+
+### 📫 Connect With Me
+
+- GitHub: [Ahmed Mohamed](https://github.com/ahmedmohmedreda122333-create)
+
+---
+
+<p align="center">
+  <i>Learning every day, building every day, getting better every day.</i> 🚀
+</p>
